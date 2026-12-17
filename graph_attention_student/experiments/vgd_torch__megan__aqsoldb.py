@@ -201,7 +201,7 @@ def target_from_metadata(e: Experiment,
 @experiment.testing
 def testing(e: Experiment):
     e.log('TESTING MODE')
-    e.NUM_EXAMPLE = 10
+    e.NUM_EXAMPLES = 10
     e.EPOCHS = 3
 
 
